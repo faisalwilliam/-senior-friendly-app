@@ -1,0 +1,16 @@
+/* This is a sample React component. You can replace it with your own content.*/
+:root {
+  --primary-color: #000;
+  
+}
+.light {
+  
+  --primary-color: #fff;
+ 
+}
+
+body{
+  background-color: var(--primary-color);
+  
+
+}
